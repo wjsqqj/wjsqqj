@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="168" height="30" viewBox="0 0 168 30" role="img" aria-label="124 total stars">
-  <rect x="0.5" y="0.5" width="167" height="29" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/>
-  <text x="11" y="19" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="11" fill="#71717A">(stars) <tspan font-family='"Inter Tight", -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", "Noto Sans CJK SC", "Helvetica Neue", Arial, sans-serif' font-size="12" font-weight="600" fill="#0A0A0A">124 total stars</tspan></text>
-  <text x="158" y="19" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="11" fill="#71717A">&#8599;</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="32" viewBox="0 0 170 32" role="img" aria-label="03 124 total stars">
+  <polygon points="0.5,0.5 161.5,0.5 169.5,8.5 169.5,31.5 0.5,31.5" fill="#FFFFFF" stroke="#0E2A4D" stroke-width="1"/>
+  <text x="12" y="20" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#1D5BB8">[03] <tspan font-weight="600" fill="#0C2340">124 total stars</tspan></text>
+  <text x="158" y="20" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="11" fill="#1D5BB8">&#8599;</text>
 </svg>

@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="150" height="30" viewBox="0 0 150 30" role="img" aria-label="yibiao.pro">
-  <rect x="0.5" y="0.5" width="149" height="29" fill="#14161C" stroke="#2E313D" stroke-width="1"/>
-  <text x="11" y="19" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="11" fill="#7C8091">(site) <tspan font-family='"Inter Tight", -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", "Noto Sans CJK SC", "Helvetica Neue", Arial, sans-serif' font-size="12" font-weight="600" fill="#F4F4F6">yibiao.pro</tspan></text>
-  <text x="140" y="19" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="11" fill="#7C8091">&#8599;</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="32" viewBox="0 0 150 32" role="img" aria-label="04 yibiao.pro">
+  <polygon points="0.5,0.5 141.5,0.5 149.5,8.5 149.5,31.5 0.5,31.5" fill="#0D2442" stroke="#5EA8F0" stroke-width="1"/>
+  <text x="12" y="20" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#38BDF8">[04] <tspan font-weight="600" fill="#ECF5FF">yibiao.pro</tspan></text>
+  <text x="138" y="20" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="11" fill="#38BDF8">&#8599;</text>
 </svg>
